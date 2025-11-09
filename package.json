@@ -1,0 +1,11 @@
+{
+  "name": "celtics-gameday",
+  "version": "1.2.0",
+  "description": "terminal cli for Celtics scores, next game, and standings",
+  "type": "module",
+  "bin": { "celtics-gameday": "src/cli.js", "cgd": "src/cli.js" },
+  "scripts": { "test": "node --test", "start": "node src/cli.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "author": "Austin"
+}
